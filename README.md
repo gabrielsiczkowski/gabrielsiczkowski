@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Gabriel 👋
 
-<!--
-**gabrielsiczkowski/gabrielsiczkowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Systems Engineering Student from Argentina  
+🚀 Focused on software development  
+📈 Currently building projects and improving my programming skills
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a first-year Systems Engineering student passionate about technology and problem-solving.
+
+Currently focused on:
+- Strengthening programming fundamentals
+- Building small but real-world oriented projects
+- Learning how software works under the hood
+
+My goal is to start gaining experience in the IT industry while continuing my studies.
+
+## 🛠 Technologies I'm working with
+
+- C++
+- Python
+- Git & GitHub
+- Linux
+
+## 📚 Currently
+
+- Improving problem-solving skills
+- Studying data structures basics
+- Building personal projects
+
+## 🎯 Goals
+
+- Contribute to open-source projects
+- Get my first role in the IT industry
+- Keep growing as a developer
